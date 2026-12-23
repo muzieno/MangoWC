@@ -43,6 +43,7 @@ upower
 wireplumber
 xdg-desktop-portal
 xdg-desktop-portal-wlr
+xdg-desktop-portal-gtk
 xwayland-satellite
 "
 $PRIV xbps-install -y $PACKAGES
