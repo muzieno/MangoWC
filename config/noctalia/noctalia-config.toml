@@ -1,0 +1,223 @@
+[bar.default]
+center = [ "weather", "spacer_2", "text_2", "spacer_3", "date", "clock" ]
+end = [ "tray", "notifications", "battery", "network", "volume", "session" ]
+hover_highlight = false
+margin_ends = 0
+shadow = false
+show_tooltip = false
+start = [ "recorder", "workspaces", "bluetooth", "media", "audio_visualizer" ]
+
+    [bar.default.dead_zone.actions]
+    left = "theme-mode-toggle"
+
+[battery]
+warning_threshold = 21
+
+[control_center]
+show_session_button = false
+show_shortcut_labels = false
+sidebar_section = "none"
+width = 750
+
+[desktop_widgets]
+enabled = false
+
+[dock]
+shadow = false
+
+[location]
+auto_locate = true
+
+[lockscreen]
+fingerprint = false
+transition = [ "honeycomb" ]
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000002", "lockscreen-widget-0000000000000003" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 960.0
+    cy = 1055.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.0
+        background_radius = 14.0
+        center_password_text = true
+        input_opacity = 0.0
+        input_radius = 7.0
+        layout = "compact"
+        show_caps_lock = false
+        show_keyboard_layout = false
+        show_login_button = false
+        show_media = false
+        show_media_controls = false
+        show_password_reveal = false
+        show_session_buttons = false
+        show_unlock_hint = false
+        show_weather = false
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 960.0
+    cy = 540.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "fancy_audio_visualizer"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        background = false
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
+    box_height = 224.0
+    box_width = 112.0
+    cx = 960.0
+    cy = 0.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "media_player"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
+        audio_visualizer = false
+        background = false
+        hide_when_no_media = true
+        layout = "vertical"
+        shadow = false
+
+[nightlight]
+enabled = true
+
+[notification]
+border = false
+
+[plugin_settings."noctalia/screen_recorder"]
+restore_portal = true
+
+[plugins]
+enabled = [ "noctalia/screen_recorder" ]
+
+[shell]
+button_borders = false
+card_borders = false
+input_borders = false
+popup_borders = false
+popup_shadows = false
+
+    [shell.launcher]
+    categories = false
+    layout = "simple"
+    show_app_origin_indicator = false
+
+    [shell.panel]
+    borders = false
+    launcher_position = "bottom_center"
+    open_near_click_clipboard = true
+    open_near_click_control_center = true
+    open_near_click_launcher = true
+    open_near_click_session = true
+    session_placement = "floating"
+    session_position = "top_right"
+    shadow = false
+    wallpaper_placement = "floating"
+    wallpaper_position = "center"
+    wallpaper_show_names = false
+
+    [shell.screen_corners]
+    enabled = true
+
+    [shell.session]
+    grid = true
+    grid_columns = 1
+    show_shortcuts = false
+
+    [shell.shadow]
+    direction = "center"
+
+    [shell.window_switcher]
+    mru = true
+    show_caption = false
+
+[theme]
+mode = "dark"
+source = "wallpaper"
+
+    [theme.templates]
+    builtin_ids = [ "cava", "foot", "luciole", "mango" ]
+    enable_community_templates = false
+
+[wallpaper]
+directory = "/home/zieno/Pictures/Wallpapers"
+transition = [ "disc", "honeycomb" ]
+
+    [wallpaper.default]
+    path = "/home/zieno/Pictures/Wallpapers/holy.deer.jpg"
+
+    [wallpaper.last]
+    path = "/home/zieno/Pictures/Wallpapers/holy.deer.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/zieno/Pictures/Wallpapers/holy.deer.jpg"
+
+[widget.audio_visualizer]
+bands = 18
+mirrored = false
+width = 106
+
+[widget.battery]
+show_label = true
+
+[widget.media]
+album_art_only = true
+hide_when_no_media = true
+rotate_album_art = true
+
+[widget.network]
+show_label = false
+
+[widget.notifications]
+hide_when_no_unread = true
+
+[widget.recorder]
+type = "noctalia/screen_recorder:recorder"
+
+[widget.spacer_2]
+length = 10
+type = "spacer"
+
+[widget.spacer_3]
+length = 10
+type = "spacer"
+
+[widget.text_2]
+text = "|"
+type = "text"
+
+[widget.volume]
+show_label = false
+
+[widget.workspaces]
+active_pill_size = 3.25
+change_color_on_hover = false
+hide_when_empty = true
+occupied_color = "outline_variant"
+pill_scale = 0.65000000000000002
+show_labels = false
